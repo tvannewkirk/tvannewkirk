@@ -1,9 +1,9 @@
 <h1>Hi, I'm Tanner! <br/></h1>
 
 <h2>About:</h2>
-I am an electrical engineer who excels at electronic assembly and testing, and thrives within fast-paced environments. I am pursuing a role where I will be able to combine my experience with fast and accurate order fulfillment with my technical skills to help electronics manufacturing companies create functional devices. My passion for electronics assembly and testing allows me to succeed within manufacturing environments.
+I am an electrical engineer who excels at electronic assembly and testing, and thrives within fast-paced environments. I am pursuing a role where I will be able to utilize my technical skills and knowledge to help electronics companies create functional devices. My passion for electronics design and testing allows me to succeed within manufacturing environments.
 <br /><br/>
-I am skilled in through-hole and surface mount soldering, and I am able to utilize magnification to produce quality joints. I am familiar with the concept of reflow soldering. I am adept at utilizing tools including multimeters, oscilloscopes, soldering irons, tweezers, wire strippers and side cutters. My ability to read and understand schematics allows me to better troubleshoot when a specific circuit is not functioning properly.
+I am skilled in through-hole and surface mount soldering, and I am able to utilize magnification to produce quality joints. I am adept at utilizing tools including multimeters, oscilloscopes, soldering irons, signal generators, and electronic design software such as KiCAD. My ability to read and understand schematics allows me to better troubleshoot when a specific circuit is not functioning properly.
 <br /><br />
 
 <h2>👨‍💻 Electronics Projects:</h2>
