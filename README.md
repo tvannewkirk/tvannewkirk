@@ -5,7 +5,7 @@ I am an electrical engineer who excels at electronic assembly and testing, and t
 <br /><br/>
 I am skilled in through-hole and surface mount soldering, and I am able to utilize magnification to produce quality joints. I am adept at utilizing tools including multimeters, oscilloscopes, soldering irons, signal generators, and electronic design software such as KiCAD. My ability to read and understand schematics allows me to better troubleshoot when a specific circuit is not functioning properly.
 <br /><br />
-I currently attend Arizona State University online and I am pursuing my master's degree in Electrical Engineering with a specialization in Electromagnetics and Microwave Circuits.
+I currently attend Arizona State University online and I am pursuing my master's degree in electrical engineering with a specialization in electromagnetics and microwave circuits.
 
 <h2>👨‍💻 Electronics Projects:</h2>
 
