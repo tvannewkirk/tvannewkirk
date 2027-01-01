@@ -10,8 +10,7 @@ I am skilled in through-hole and surface mount soldering, and I am able to utili
 
 - [Handheld Video Game Project](https://github.com/tvannewkirk/Handheld-Video-Game-Project)
 - [FM Radio Circuit Assembly Project](https://github.com/tvannewkirk/FM-Radio-Circuit-Assembly-Project)
-- [SMD LED Flasher Circuit Project](https://github.com/tvannewkirk/SMD-LED-Flasher-Circuit)
-- [FPGA Digital Clock Project]
+- [FPGA Digital Clock Project](https://github.com/tvannewkirk/FPGA-Digital-Clock-Project)
 
 <h2>📄 Education: </h2>
 
